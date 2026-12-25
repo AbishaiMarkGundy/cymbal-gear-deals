@@ -1,0 +1,21 @@
+{
+  "name": "cymbal-gear-deals",
+  "version": "1.0.0",
+  "description": "Live new and used prices and the best deals on music gear from cymbal.com: guitars, basses, amps, pedals, drum kits, snares, cymbals, drumsticks, digital pianos and DJ gear.",
+  "author": {
+    "name": "Cymbal",
+    "url": "https://cymbal.com"
+  },
+  "homepage": "https://cymbal.com",
+  "repository": "https://github.com/AbishaiMarkGundy/cymbal-gear-deals",
+  "license": "MIT",
+  "keywords": [
+    "music",
+    "gear",
+    "guitar",
+    "drums",
+    "deals",
+    "prices"
+  ],
+  "privacyPolicyUrl": "https://cymbal.com/privacy"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "cymbal-gear-deals",
+  "version": "1.0.0",
+  "description": "Live new and used prices and the best deals on music gear from cymbal.com: guitars, basses, amps, pedals, drum kits, snares, cymbals, drumsticks, digital pianos and DJ gear.",
+  "mcpServers": {
+    "cymbal": { "httpUrl": "https://cymbal.com/api/mcp/gemini" }
+  },
+  "contextFileName": "GEMINI.md"
+}

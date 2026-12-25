@@ -1,0 +1,8 @@
+{
+  "name": "cymbal",
+  "owner": { "name": "Cymbal", "url": "https://cymbal.com" },
+  "metadata": { "description": "Cymbal's music gear deals plugin" },
+  "plugins": [
+    { "name": "cymbal-gear-deals", "source": "./", "version": "1.0.0", "description": "Live new and used prices and the best deals on music gear from cymbal.com: guitars, basses, amps, pedals, drum kits, snares, cymbals, drumsticks, digital pianos and DJ gear." }
+  ]
+}

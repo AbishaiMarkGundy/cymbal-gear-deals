@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "cymbal": { "type": "http", "url": "https://cymbal.com/api/mcp/claude" }
+  }
+}

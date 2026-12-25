@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cymbal-gear-deals",
+  "version": "1.0.0",
+  "description": "Live new and used prices and the best deals on music gear from cymbal.com: guitars, basses, amps, pedals, drum kits, snares, cymbals, drumsticks, digital pianos and DJ gear.",
+  "author": { "name": "Cymbal", "url": "https://cymbal.com" },
+  "homepage": "https://cymbal.com",
+  "repository": "https://github.com/AbishaiMarkGundy/cymbal-gear-deals",
+  "license": "MIT",
+  "keywords": ["music", "gear", "guitar", "drums", "deals", "prices"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cymbal",
+        "shortDescription": "Best deals and live prices on music gear",
+        "longDescription": "Live new and used prices and the best deals on music gear from cymbal.com: guitars, basses, amps, pedals, drum kits, snares, cymbals, drumsticks, digital pianos and DJ gear. Compare products, check whether a price is good, and get buy links. Read-only, no sign-in.",
+        "developerName": "Cymbal",
+        "category": "Shopping",
+        "capabilities": ["Read"],
+        "websiteURL": "https://cymbal.com",
+        "privacyPolicyURL": "https://cymbal.com/privacy",
+        "termsOfServiceURL": "https://cymbal.com/terms",
+        "defaultPrompt": [
+          "Find me the best deal on a used Fender Stratocaster under $800.",
+          "Is $450 a good price for a Boss RC-505 loop station?",
+          "Compare the Yamaha P-145 and Roland FP-30X digital pianos."
+        ],
+        "brandColor": "#B8860B",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
